@@ -3,8 +3,8 @@ local placeId = game.PlaceId
 local volt_str = 'Volt/'
 
 local gameList = {
-    [126642046443487] = volt_str .. 'games/reincarnated.luau',
-    [97598239454123] = volt_str .. 'games/gag2.luau',
+    [126642046443487] = volt_str .. 'games/reincarnated.lua',
+    [97598239454123] = volt_str .. 'games/gag2.lua',
     [15419987333] = volt_str .. 'games/craftwars_random.lua',
     [107457593564828] = volt_str .. 'games/craftwars_redux.lua',
     [1417427737] = volt_str .. 'games/mining.lua',
